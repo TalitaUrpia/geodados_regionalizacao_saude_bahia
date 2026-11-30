@@ -17,6 +17,17 @@ O arquivo `regionalizacao_saude_bahia_ibge2025_pdr2026.gpkg` reúne quatro camad
 | `macrorregioes_saude` | Macrorregiões de saúde | 9 |
 | `bahia` | Limite estadual | 1 |
 
+## Download da base geoespacial
+
+A base geoespacial está disponível para download em
+formato GeoPackage (.gpkg).
+
+**Versão:** v1
+
+**Tamanho do arquivo:** 28,96 MiB
+
+[Baixar base geoespacial — IBGE 2025 e PDR 2026]([COLE_O_LINK_AQUI](https://github.com/TalitaUrpia/geodados_regionalizacao_saude_bahia/releases/download/v1/regionalizacao_saude_bahia_ibge2025_pdr2026.gpkg))
+
 ## Características técnicas
 
 - **Abrangência geográfica:** Estado da Bahia, Brasil.
