@@ -90,6 +90,15 @@ Os dados provenientes de terceiros permanecem sujeitos às respectivas condiçõ
 
 Consulte o arquivo [LICENSE](LICENSE) para mais informações.
 
+## Como citar esta base
+
+URPIA, Talita Moreira. Base geoespacial da regionalização da saúde da Bahia: IBGE 2025 e PDR 2026. Versão 1. 2026.
+Disponível em: https://github.com/TalitaUrpia/geodados_regionalizacao_saude_bahia.
+
+### Fonte para produtos cartográficos
+
+Fonte: IBGE (Malha Municipal Digital, 2025) e SESAB (Plano Diretor de Regionalização, 2026). Base geoespacial elaborada por Talita Urpia (2026).
+
 ## Atualização
 
 - **Versão:** 1.0.0
