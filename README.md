@@ -72,9 +72,13 @@ O arquivo GeoPackage pode ser utilizado em softwares de geoprocessamento e ambie
 
 ## Considerações
 
-Esta base geoespacial constitui um produto derivado de fontes oficiais, elaborado para fins técnicos, científicos e analíticos.
+Esta base geoespacial constitui um produto derivado da Malha Municipal Digital 2025 do IBGE, elaborada mediante integração de informações da regionalização da saúde da Bahia, agregação de polígonos municipais, adequação dos atributos e conversão para o formato GeoPackage.
 
-Não se trata de um produto cartográfico oficial publicado ou homologado pelo IBGE ou pela SESAB. Recomenda-se consultar as fontes originais para informações oficiais e eventuais atualizações da regionalização da saúde.
+A Malha Municipal Digital 2025 é disponibilizada pelo IBGE sob licença compatível com a Creative Commons Atribuição 4.0 Internacional (CC BY 4.0), conforme estabelecido nas Notas Metodológicas nº 01/2026.
+
+Os limites territoriais representados são aproximados e não constituem instrumentos legais de demarcação territorial.
+
+Esta base não constitui publicação oficial do IBGE ou da Secretaria da Saúde do Estado da Bahia (SESAB). Sua utilização é de responsabilidade do usuário.
 
 ## Atualização
 
