@@ -8,9 +8,9 @@ authors:
     orcid: "https://orcid.org/0000-0002-5217-5123"
 version: "1"
 date-released: 2026-11-30
-repository-code: "https://github.com/TalitaUrpia/geodados_regionalizacao_saude_bahia"
 url: "https://github.com/TalitaUrpia/geodados_regionalizacao_saude_bahia"
 license: CC-BY-4.0
+abstract: "Base geoespacial da regionalização da saúde da Bahia, elaborada a partir da Malha Municipal do IBGE (2025) e do Plano Diretor de Regionalização (PDR) da Bahia (2026). Reúne quatro camadas territoriais em formato GeoPackage: 417 municípios, 28 regiões de saúde, nove macrorregiões de saúde e o limite estadual."
 keywords:
   - Bahia
   - Regionalização da saúde
