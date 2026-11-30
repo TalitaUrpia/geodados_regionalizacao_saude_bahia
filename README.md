@@ -39,6 +39,10 @@ formato GeoPackage (.gpkg).
 - **Referência da regionalização da saúde:** 2026.
 - **Ferramentas utilizadas:** QGIS e R.
 
+## Dicionário de dados
+
+A descrição dos atributos das quatro camadas territoriais, incluindo os nomes das variáveis, tipos de dados e identificadores territoriais, está disponível no [Dicionário de dados](documentacao/dicionario_de_dados.md).
+
 ## Fontes dos dados
 
 - **Instituto Brasileiro de Geografia e Estatística (IBGE):** Malha Municipal 2025.
