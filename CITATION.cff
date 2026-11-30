@@ -5,6 +5,7 @@ title: "Base geoespacial da regionalização da saúde da Bahia: IBGE 2025 e PDR
 authors:
   - family-names: "Urpia"
     given-names: "Talita Moreira"
+    orcid: "https://orcid.org/0000-0002-5217-5123"
 version: "1"
 date-released: 2026-11-30
 repository-code: "https://github.com/TalitaUrpia/geodados_regionalizacao_saude_bahia"
