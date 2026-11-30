@@ -101,5 +101,5 @@ Fonte: IBGE (Malha Municipal Digital, 2025) e SESAB (Plano Diretor de Regionaliz
 
 ## Atualização
 
-- **Versão:** 1.0.0
+- **Versão:** 1
 - **Data de elaboração:** 30 de novembro de 2026.
