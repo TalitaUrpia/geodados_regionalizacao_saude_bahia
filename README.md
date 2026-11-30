@@ -1,2 +1,67 @@
-# geodados_regionalizacao_saude_bahia
-Base geoespacial da regionalização da saúde da Bahia, elaborada a partir da malha municipal do IBGE (2025) e do PDR Bahia (2026), contendo limites municipais, regionais, macrorregionais e estadual, em formato GeoPackage (.gpkg).
+# Base Geoespacial da Regionalização da Saúde da Bahia
+
+## Apresentação
+
+Este repositório disponibiliza uma base geoespacial da regionalização da saúde do Estado da Bahia, elaborada a partir da Malha Municipal do Instituto Brasileiro de Geografia e Estatística (IBGE), referente ao ano de 2025, e do Plano Diretor de Regionalização (PDR) da Bahia de 2026.
+
+A iniciativa tem como objetivo facilitar o acesso e a utilização de dados geoespaciais da regionalização da saúde, contribuindo para o desenvolvimento de análises espaciais, estudos epidemiológicos, atividades de vigilância em saúde, planejamento e gestão do Sistema Único de Saúde (SUS).
+
+## Base geoespacial
+
+O arquivo `regionalizacao_saude_bahia_ibge2025_pdr2026.gpkg` reúne quatro camadas territoriais em um único GeoPackage:
+
+| Camada | Descrição | Número de feições |
+|---|---|---:|
+| `municipios` | Municípios da Bahia | 417 |
+| `regioes_saude` | Regiões de saúde | 28 |
+| `macrorregioes_saude` | Macrorregiões de saúde | 9 |
+| `bahia` | Limite estadual | 1 |
+
+## Características técnicas
+
+- **Abrangência geográfica:** Estado da Bahia, Brasil.
+- **Formato:** GeoPackage (.gpkg).
+- **Tipo de geometria:** MultiPolygon.
+- **Sistema de referência de coordenadas:** SIRGAS 2000.
+- **Código EPSG:** 4674.
+- **Referência cartográfica:** 2025.
+- **Referência da regionalização da saúde:** 2026.
+- **Ferramentas utilizadas:** QGIS e R.
+
+## Fontes dos dados
+
+- **Instituto Brasileiro de Geografia e Estatística (IBGE):** Malha Municipal 2025.
+- **Secretaria da Saúde do Estado da Bahia (SESAB):** Plano Diretor de Regionalização (PDR) da Bahia, 2026.
+
+## Metodologia de elaboração
+
+A base geoespacial foi elaborada a partir da vinculação dos municípios da malha territorial do IBGE às respectivas regiões e macrorregiões de saúde, conforme o PDR da Bahia de 2026.
+
+Os limites das regiões de saúde, das macrorregiões de saúde e do estado foram obtidos por meio da agregação das geometrias municipais, utilizando a ferramenta Dissolver do QGIS.
+
+As quatro camadas foram reunidas em um único arquivo GeoPackage, com padronização dos atributos no R.
+
+## Possibilidades de aplicação
+
+- Elaboração de mapas temáticos;
+- Análises espaciais e epidemiológicas;
+- Monitoramento de indicadores de saúde;
+- Produção de boletins epidemiológicos;
+- Planejamento e gestão regional do SUS;
+- Desenvolvimento de painéis de informações em saúde;
+- Pesquisas científicas e atividades acadêmicas.
+
+## Utilização
+
+O arquivo GeoPackage pode ser utilizado em softwares de geoprocessamento e ambientes de análise de dados compatíveis com esse formato, como QGIS, ArcGIS, R e Python.
+
+## Considerações
+
+Esta base geoespacial constitui um produto derivado de fontes oficiais, elaborado para fins técnicos, científicos e analíticos.
+
+Não se trata de um produto cartográfico oficial publicado ou homologado pelo IBGE ou pela SESAB. Recomenda-se consultar as fontes originais para informações oficiais e eventuais atualizações da regionalização da saúde.
+
+## Atualização
+
+- **Versão:** 1.0.0
+- **Data de elaboração:** 30 de novembro de 2026.
