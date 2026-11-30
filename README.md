@@ -26,7 +26,7 @@ formato GeoPackage (.gpkg).
 
 **Tamanho do arquivo:** 28,96 MiB
 
-[Baixar base geoespacial — IBGE 2025 e PDR 2026]([COLE_O_LINK_AQUI](https://github.com/TalitaUrpia/geodados_regionalizacao_saude_bahia/releases/download/v1/regionalizacao_saude_bahia_ibge2025_pdr2026.gpkg))
+[Baixar base geoespacial — IBGE 2025 e PDR 2026](https://github.com/TalitaUrpia/geodados_regionalizacao_saude_bahia/releases/download/v1/regionalizacao_saude_bahia_ibge2025_pdr2026.gpkg)
 
 ## Características técnicas
 
