@@ -80,6 +80,16 @@ Os limites territoriais representados são aproximados e não constituem instrum
 
 Esta base não constitui publicação oficial do IBGE ou da Secretaria da Saúde do Estado da Bahia (SESAB). Sua utilização é de responsabilidade do usuário.
 
+## Licença
+
+As contribuições originais deste projeto são disponibilizadas sob a licença [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+A licença permite a utilização, adaptação e redistribuição do material licenciado, inclusive para fins comerciais, desde que sejam atribuídos os devidos créditos.
+
+Os dados provenientes de terceiros permanecem sujeitos às respectivas condições de utilização.
+
+Consulte o arquivo [LICENSE](LICENSE) para mais informações.
+
 ## Atualização
 
 - **Versão:** 1.0.0
